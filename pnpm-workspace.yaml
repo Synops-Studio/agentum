@@ -1,0 +1,5 @@
+packages:
+  - apps/*
+
+minimumReleaseAgeExclude:
+  - glisse@1.0.2

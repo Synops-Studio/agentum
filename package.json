@@ -1,0 +1,14 @@
+{
+  "name": "agentum-prototype-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter @agentum/prototype dev",
+    "build": "pnpm --filter @agentum/prototype build",
+    "start": "pnpm --filter @agentum/prototype start",
+    "typecheck": "pnpm --filter @agentum/prototype typecheck"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0"
+  }
+}
